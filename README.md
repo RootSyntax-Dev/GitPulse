@@ -2,7 +2,7 @@
 
 GitPulse is a client-side React + TypeScript analytics dashboard that maps any public GitHub profile into an interactive repository constellation and scores recruiter readiness across four weighted engineering pillars.
 
-- **Live Deployment:** 
+#
 
 > Live `https://gitpulse.onrender.com`
 
