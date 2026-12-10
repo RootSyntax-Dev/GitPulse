@@ -4,7 +4,7 @@ GitPulse is a client-side React + TypeScript analytics dashboard that maps any p
 
 #
 
-> Live `https://gitpulse.onrender.com`
+> Live (https://gitpulse.onrender.com)
 
 ## Features
 
@@ -67,3 +67,7 @@ npm run build
 4. Click **Create Static Site**.
 
 > **Note**: GitPulse runs 100% client-side and communicates directly with `https://api.github.com`. No backend server or environment variables are required.
+
+---
+
+<p align="center">Developed with ❤️ by <strong>RootSyntax-Dev</strong></p>
