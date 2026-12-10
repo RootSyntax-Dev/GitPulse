@@ -4,7 +4,7 @@ GitPulse is a client-side React + TypeScript analytics dashboard that maps any p
 
 #
 
-> **Live Demo:** [https://gitpulse.onrender.com](https://gitpulse.onrender.com/)
+> **Live Demo:** [https://gitpulse-1vml.onrender.com](https://gitpulse-1vml.onrender.com/)
 
 ## Features
 
